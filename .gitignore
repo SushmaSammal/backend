@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+jspm_packages/
+web_modules/
+src/uploads/*
+src/uploads/
+
+# Debug logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables and secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+
+# Production build outputs
+dist/
+build/
+.next/
+.nuxt/
+out/
+
+# Runtime data and processes
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Testing and coverage
+coverage/
+.nyc_output/
+
+# IDEs and Text Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
